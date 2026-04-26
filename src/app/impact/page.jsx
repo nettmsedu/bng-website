@@ -23,7 +23,7 @@ const TESTIMONIALS = [
 
 const MEDIA = [
   { outlet: 'Sakshi TV', title: 'How This Hyderabad NGO Is Running India\'s Only Barter Economy', date: 'March 2026', type: 'TV' },
-  { outlet: 'Eenadu', title: 'Laxmi Sravanthi — The Quiet Revolutionary Of Punjagutta', date: 'February 2026', type: 'Newspaper' },
+  { outlet: 'Eenadu', title: 'Seetha Nettem — The Quiet Revolutionary Of Punjagutta', date: 'February 2026', type: 'Newspaper' },
   { outlet: 'ETV Bharat', title: 'From Cycle Repairs To Solar Panels: The bNg Story', date: 'January 2026', type: 'Web' },
   { outlet: 'Deccan Chronicle', title: 'NGO Delivers Flood Relief 48 Hours Before Govt Response', date: 'October 2023', type: 'Newspaper' },
 ];

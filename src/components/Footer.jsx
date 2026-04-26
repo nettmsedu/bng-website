@@ -52,12 +52,12 @@ export default function Footer() {
         <div className="footer-col">
           <h4>Our Causes</h4>
           <ul>
-            <li><a href="#"><i className="fas fa-chevron-right"></i>Green Energy</a></li>
-            <li><a href="#"><i className="fas fa-chevron-right"></i>Women Empowerment</a></li>
-            <li><a href="#"><i className="fas fa-chevron-right"></i>Rural Startups</a></li>
-            <li><a href="#"><i className="fas fa-chevron-right"></i>Tree Plantation</a></li>
-            <li><a href="#"><i className="fas fa-chevron-right"></i>Health Camps</a></li>
-            <li><a href="#"><i className="fas fa-chevron-right"></i>Gram Swaraj</a></li>
+            <li><Link href="/causes#green-energy"><i className="fas fa-chevron-right"></i>Green Energy</Link></li>
+            <li><Link href="/causes#women"><i className="fas fa-chevron-right"></i>Women Empowerment</Link></li>
+            <li><Link href="/causes#startups"><i className="fas fa-chevron-right"></i>Rural Startups</Link></li>
+            <li><Link href="/causes#trees"><i className="fas fa-chevron-right"></i>Tree Plantation</Link></li>
+            <li><Link href="/causes#health"><i className="fas fa-chevron-right"></i>Health Camps</Link></li>
+            <li><Link href="/causes#gram-swaraj"><i className="fas fa-chevron-right"></i>Gram Swaraj</Link></li>
           </ul>
         </div>
 
@@ -81,8 +81,8 @@ export default function Footer() {
           </div>
           <div className="footer-lang">
             <button className="lang-btn active" type="button">EN</button>
-            <button className="lang-btn" type="button">తెలుగు</button>
-            <button className="lang-btn" type="button">हिंदी</button>
+            <button className="lang-btn" type="button" disabled style={{ opacity: 0.45, cursor: 'not-allowed' }} title="Coming Soon">తెలుగు (Soon)</button>
+            <button className="lang-btn" type="button" disabled style={{ opacity: 0.45, cursor: 'not-allowed' }} title="Coming Soon">हिंदी (Soon)</button>
           </div>
         </div>
       </div>
@@ -90,9 +90,9 @@ export default function Footer() {
       <div className="footer-bottom">
         <span>© 2026 Barter &amp; Green Foundation. NGO Reg. No. 869/2016. All rights reserved.</span>
         <div className="footer-bottom-links">
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Use</a>
-          <a href="#">Sitemap</a>
+          <Link href="/privacy-policy">Privacy Policy</Link>
+          <Link href="/terms-of-use">Terms of Use</Link>
+          <Link href="/sitemap">Sitemap</Link>
         </div>
       </div>
     </footer>

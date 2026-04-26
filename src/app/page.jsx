@@ -174,6 +174,139 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* NARI SHAKTI */}
+      <section
+        id="nari-shakti"
+        className="section reveal"
+        style={{ background: 'linear-gradient(135deg, #F5E6F0 0%, #FDEDF9 100%)', scrollMarginTop: '80px' }}
+      >
+        <div className="container" style={{ maxWidth: '1100px' }}>
+          <div className="section-header center">
+            <div className="section-label" style={{ color: '#c2185b', letterSpacing: '3px' }}>🌸 नारी शक्ति</div>
+            <h2 className="section-title">
+              <span style={{ color: '#c2185b' }}>नारी शक्ति</span> — Women are the Heart of bNg
+            </h2>
+            <p className="section-sub" style={{ color: 'var(--dark)' }}>
+              Founded by a woman. Run by women. Building women&apos;s economic independence.
+            </p>
+          </div>
+
+          {/* Three big stats */}
+          <div className="grid-3" style={{ gap: '20px', maxWidth: '900px', margin: '0 auto 48px' }}>
+            {[
+              { n: '1,840+', l: 'Women members across India' },
+              { n: '3 of 5', l: 'We Five seats reserved for women in every chapter' },
+              { n: '27', l: 'Women who reached Platinum Green Rating tier' },
+            ].map((s, i) => (
+              <div
+                key={i}
+                style={{
+                  background: 'white',
+                  borderRadius: 'var(--radius-lg)',
+                  padding: '32px 20px',
+                  textAlign: 'center',
+                  boxShadow: 'var(--shadow)',
+                  borderTop: '4px solid #c2185b',
+                }}
+              >
+                <div style={{ fontFamily: 'Poppins', fontSize: '40px', fontWeight: 900, color: '#c2185b', lineHeight: 1 }}>
+                  {s.n}
+                </div>
+                <div style={{ fontSize: '14px', color: 'var(--gray)', marginTop: '10px', lineHeight: 1.5 }}>{s.l}</div>
+              </div>
+            ))}
+          </div>
+
+          {/* Four feature cards 2x2 */}
+          <div className="grid-2" style={{ gap: '20px', maxWidth: '1000px', margin: '0 auto 40px' }}>
+            {[
+              {
+                e: '🧵',
+                t: 'Skill to Credit',
+                d: 'Every skill a woman holds — tailoring, cooking, childcare, teaching, farming — is a barter asset. We make it visible and valuable.',
+              },
+              {
+                e: '💼',
+                t: 'Women-Led Governance',
+                d: 'Minimum 3 of 5 We Five positions in every chapter are held by women. Not as a quota — as a foundation.',
+              },
+              {
+                e: '🌸',
+                t: 'Women\u2019s Startup Priority',
+                d: 'Startup Kits are preferentially allocated to women-led households when demand exceeds supply.',
+              },
+              {
+                e: '📱',
+                t: 'Women\u2019s WhatsApp Circle',
+                d: 'Dedicated women-only WhatsApp community for peer support, listings, skill sharing, and camp information.',
+              },
+            ].map((c, i) => (
+              <div
+                key={i}
+                style={{
+                  background: 'white',
+                  borderRadius: 'var(--radius)',
+                  padding: '24px',
+                  boxShadow: 'var(--shadow)',
+                  display: 'flex',
+                  gap: '16px',
+                  alignItems: 'flex-start',
+                }}
+              >
+                <div style={{ fontSize: '40px', flexShrink: 0 }}>{c.e}</div>
+                <div>
+                  <h4 style={{ fontFamily: 'Poppins', fontSize: '17px', fontWeight: 700, color: '#c2185b', marginBottom: '8px' }}>
+                    {c.t}
+                  </h4>
+                  <p style={{ fontSize: '14px', color: 'var(--dark)', lineHeight: 1.6 }}>{c.d}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Testimonial */}
+          <div
+            style={{
+              background: 'white',
+              borderRadius: 'var(--radius-lg)',
+              padding: '32px 40px',
+              maxWidth: '760px',
+              margin: '0 auto 40px',
+              boxShadow: 'var(--shadow-lg)',
+              borderLeft: '5px solid #c2185b',
+              position: 'relative',
+            }}
+          >
+            <div style={{ fontSize: '60px', position: 'absolute', top: '-10px', left: '20px', color: '#c2185b', opacity: 0.2, fontFamily: 'Georgia, serif' }}>
+              &ldquo;
+            </div>
+            <p style={{ fontSize: '17px', color: 'var(--dark)', lineHeight: 1.7, fontStyle: 'italic', marginBottom: '16px' }}>
+              I was a homemaker with zero income. My cooking skill is now listed at 4 BC per session.
+              I reached Gold tier in 6 months. My family&apos;s Organic Kit paid for itself.
+            </p>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+              <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#FDEDF9', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '20px' }}>
+                👩
+              </div>
+              <div>
+                <div style={{ fontWeight: 700, color: '#c2185b', fontSize: '14px' }}>Kavitha</div>
+                <div style={{ fontSize: '12px', color: 'var(--gray)' }}>Hyderabad · 🥇 Gold member</div>
+              </div>
+            </div>
+          </div>
+
+          <div style={{ textAlign: 'center' }}>
+            <Link
+              href="/join"
+              className="btn btn-lg"
+              style={{ background: '#c2185b', color: 'white' }}
+            >
+              <i className="fas fa-heart"></i> Join the Women&apos;s Circle →
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* GREEN RATING */}
       <section className="section reveal" style={{ background: 'var(--mint)' }}>
         <div className="section-header center">
@@ -277,6 +410,41 @@ export default function HomePage() {
           <span className="govt-tag">🌾 Gram Swaraj</span>
         </div>
       </div>
+
+      {/* VISION 2030 — GRAM SWARAJ COLONY */}
+      <section
+        id="vision-2030"
+        className="reveal"
+        style={{
+          background: 'linear-gradient(135deg, #FFF7E6 0%, #E1F5EE 50%, #FDEDF9 100%)',
+          padding: '72px 5%',
+        }}
+      >
+        <div className="container" style={{ maxWidth: '900px' }}>
+          <div className="grid-2" style={{ gap: '40px', alignItems: 'center' }}>
+            <div style={{ textAlign: 'center', fontSize: '128px', lineHeight: 1 }}>🏡</div>
+            <div>
+              <div className="section-label" style={{ color: 'var(--dark-green)', letterSpacing: '2.5px' }}>
+                Vision 2030
+              </div>
+              <h2 style={{ fontSize: 'clamp(24px,3vw,34px)', color: 'var(--dark-green)', fontWeight: 800, marginBottom: '14px' }}>
+                The First <span style={{ color: 'var(--green)' }}>Gram Swaraj Colony</span>
+              </h2>
+              <p style={{ fontSize: '16px', color: 'var(--dark)', lineHeight: 1.8, marginBottom: '20px' }}>
+                A self-sustaining village of <strong>500 families</strong>. <strong>100% solar-powered.</strong>
+                Every family running an MSME. All exchanges by barter — no cash dependency. Governed by a
+                community-elected We Five council with women in the majority. This is where bNg is going.
+              </p>
+              <Link
+                href="/causes#gram-swaraj"
+                className="btn btn-green"
+              >
+                <i className="fas fa-arrow-right"></i> Explore the Vision
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* JOIN CTA */}
       <section className="join-cta reveal">

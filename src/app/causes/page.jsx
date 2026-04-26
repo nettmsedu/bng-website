@@ -31,7 +31,7 @@ const CAUSES = [
     color: '#FFE6F0',
     accent: '#c2185b',
     summary:
-      'bNg is women-led. Founded by Smt. Laxmi Sravanthi, we built a system where a tailor, a home-cook, or a farm worker can turn her skills into community credits without asking anyone for money.',
+      'bNg is women-led. Co-founded by Smt. Seetha Nettem, we built a system where a tailor, a home-cook, or a farm worker can turn her skills into community credits without asking anyone for money.',
     impact: [
       { n: '1,840', l: 'Women members' },
       { n: '310', l: 'Women-led barter listings' },
@@ -132,6 +132,12 @@ export default function CausesPage() {
               {c.emoji} {c.name}
             </a>
           ))}
+          <a
+            href="#gram-swaraj"
+            style={{ background: 'linear-gradient(135deg, #FFF7E6, #E1F5EE)', color: 'var(--dark-green)', padding: '8px 18px', borderRadius: 50, fontSize: 13, fontWeight: 700, textDecoration: 'none', border: '1px dashed var(--green)' }}
+          >
+            🏡 Gram Swaraj
+          </a>
         </div>
       </section>
 
@@ -184,13 +190,109 @@ export default function CausesPage() {
         </section>
       ))}
 
+      {/* GRAM SWARAJ — 7th cause / philosophical foundation */}
+      <section
+        id="gram-swaraj"
+        className="section reveal"
+        style={{ background: 'linear-gradient(135deg, #FFF7E6 0%, #E1F5EE 100%)', scrollMarginTop: '80px' }}
+      >
+        <div className="container" style={{ maxWidth: '1000px' }}>
+          <div className="section-header center">
+            <div className="section-label" style={{ color: 'var(--dark-green)' }}>The Foundation</div>
+            <h2 className="section-title">
+              🏡 Gram Swaraj — <span>Village Self-Reliance</span>
+            </h2>
+            <p style={{ color: 'var(--gray)', fontSize: '17px', maxWidth: '720px', margin: '0 auto', fontStyle: 'italic' }}>
+              Gandhi&apos;s vision. Our mission.
+            </p>
+          </div>
+
+          <div style={{ background: 'white', borderRadius: 'var(--radius-lg)', padding: '40px', boxShadow: 'var(--shadow)', marginBottom: '32px' }}>
+            <p style={{ fontSize: '16px', color: 'var(--dark)', lineHeight: 1.8 }}>
+              <strong style={{ color: 'var(--dark-green)' }}>Gram Swaraj — village self-rule</strong> — was Mahatma Gandhi&apos;s vision for India:
+              every village meeting its own needs through community exchange, local production, and collective governance.
+              bNg is Gandhi&apos;s Gram Swaraj vision given a 21st-century digital engine. Every Barter Mela, every BC transaction,
+              every solar installation, every MSME startup launched through bNg is a step toward a village that needs no charity —
+              <strong style={{ color: 'var(--dark-green)' }}> only community.</strong>
+            </p>
+          </div>
+
+          <h3 style={{ textAlign: 'center', fontSize: '22px', color: 'var(--dark-green)', marginBottom: '24px' }}>
+            How bNg Builds Gram Swaraj — <span style={{ color: 'var(--green)' }}>4 Pillars</span>
+          </h3>
+          <div className="grid-2" style={{ gap: '20px', marginBottom: '40px' }}>
+            {[
+              {
+                n: '1',
+                t: 'Barter Economy',
+                d: 'Replace cash dependency with community exchange. Local goods and services flow without money — every member is a producer and a consumer.',
+                bg: '#E1F5EE',
+                accent: 'var(--green)',
+              },
+              {
+                n: '2',
+                t: 'Green Self-Sufficiency',
+                d: 'Solar power, organic farming, EV mobility. Every village generates its own energy and food — no grid dependency, no chemical inputs.',
+                bg: '#FFF7E6',
+                accent: 'var(--amber)',
+              },
+              {
+                n: '3',
+                t: 'MSME Village Economy',
+                d: 'Every family a micro-enterprise. Startup Kits, MSME Udyam registration, Mudra loans — all facilitated through bNg.',
+                bg: '#F0E6FF',
+                accent: '#7c3aed',
+              },
+              {
+                n: '4',
+                t: 'We Five Governance',
+                d: 'Community-elected leadership. No politicians. No top-down control. The village decides for itself — with women in the majority.',
+                bg: '#FFE6F0',
+                accent: '#c2185b',
+              },
+            ].map((p) => (
+              <div key={p.n} style={{ background: p.bg, borderRadius: 'var(--radius)', padding: '28px', borderLeft: `5px solid ${p.accent}` }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '10px' }}>
+                  <div style={{ width: '36px', height: '36px', borderRadius: '50%', background: p.accent, color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Poppins', fontWeight: 800, fontSize: '15px' }}>
+                    {p.n}
+                  </div>
+                  <h4 style={{ fontSize: '17px', color: 'var(--dark-green)', fontFamily: 'Poppins', fontWeight: 700 }}>
+                    Pillar {p.n} — {p.t}
+                  </h4>
+                </div>
+                <p style={{ fontSize: '14px', color: 'var(--dark)', lineHeight: 1.7 }}>{p.d}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="grid-3" style={{ gap: '16px', marginBottom: '32px' }}>
+            {[
+              { n: '47', l: 'Villages currently touched by bNg chapters', accent: 'var(--green)' },
+              { n: '₹0', l: 'Outside money required for a village that reaches 500 active members', accent: 'var(--amber)' },
+              { n: '2030', l: 'First Gram Swaraj Colony — 500 families, all solar, all MSME, all barter', accent: '#7c3aed' },
+            ].map((s, i) => (
+              <div key={i} style={{ background: 'white', borderRadius: 'var(--radius)', padding: '24px', textAlign: 'center', boxShadow: 'var(--shadow)' }}>
+                <div style={{ fontFamily: 'Poppins', fontSize: '36px', fontWeight: 900, color: s.accent }}>{s.n}</div>
+                <div style={{ fontSize: '13px', color: 'var(--gray)', marginTop: '6px' }}>{s.l}</div>
+              </div>
+            ))}
+          </div>
+
+          <div style={{ textAlign: 'center' }}>
+            <Link href="/join" className="btn btn-primary btn-lg">
+              <i className="fas fa-seedling"></i> Help Build a Gram Swaraj Village →
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* CTA */}
       <section style={{ padding: '80px 5%', background: 'linear-gradient(135deg,var(--green),var(--dark-green))', textAlign: 'center' }}>
         <h2 style={{ fontSize: 'clamp(28px,4vw,46px)', color: 'white', fontWeight: 900, marginBottom: '14px' }}>
           Pick Your <span style={{ color: 'var(--amber)' }}>Cause.</span> Contribute.
         </h2>
         <p style={{ color: 'rgba(255,255,255,0.75)', fontSize: '18px', marginBottom: '36px' }}>
-          Every 2 hours you donate turns into 1 Barter Credit. Every credit powers one of the six causes above.
+          Every 2 hours you donate turns into 1 Barter Credit. Every credit powers one of the seven causes above.
         </p>
         <Link href="/join" className="btn btn-primary btn-lg">
           <i className="fas fa-hand-holding-heart"></i> Join &amp; Contribute

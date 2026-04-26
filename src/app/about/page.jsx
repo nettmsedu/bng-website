@@ -75,21 +75,59 @@ export default function AboutPage() {
           <div className="founder-card reveal">
             <div className="founder-img">👩</div>
             <div>
-              <div className="founder-name">Smt. Laxmi Sravanthi</div>
-              <div className="founder-title">Founder &amp; President — bNg Barter &amp; Green Foundation</div>
+              <div className="founder-name">Smt. Seetha Nettem</div>
+              <div className="founder-title">Secretary &amp; Co-Founder — bNg Barter &amp; Green Foundation</div>
               <div className="founder-quote">
-                &quot;I saw daily-wage workers give their best to society and receive nothing. I asked — what if
-                their time itself was currency? That question became bNg.&quot;
+                &quot;Every woman has a skill. Every skill has a value. bNg turns that value into a life.&quot;
               </div>
               <p style={{ fontSize: '14px', color: 'var(--gray)' }}>
-                A women&apos;s rights activist and social entrepreneur from Hyderabad, Laxmi Sravanthi founded bNg in
-                2016 with ₹0 investment — only a vision and community trust. Under her leadership, bNg has grown
-                into a registered NGO with members across Telangana, AP, and beyond.
+                A women&apos;s community leader and social entrepreneur from Hyderabad, Smt. Seetha Nettem
+                co-founded bNg in 2016 with a conviction that India&apos;s women need not wait for charity —
+                they need a system that recognises and rewards what they already do. Under her leadership,
+                bNg has grown into a registered NGO with members across Telangana, AP, and beyond.
               </p>
               <div style={{ display: 'flex', gap: '12px', marginTop: '16px', flexWrap: 'wrap' }}>
-                <span className="badge badge-green"><i className="fas fa-award"></i> Govt. Recognised NGO</span>
+                <span className="badge badge-green"><i className="fas fa-shield-alt"></i> Co-Founder</span>
                 <span className="badge badge-amber"><i className="fas fa-star"></i> Women&apos;s Empowerment Leader</span>
+                <span className="badge badge-green"><i className="fas fa-award"></i> Secretary, NGO Reg. 869/2016</span>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* NARI SHAKTI LEADERSHIP */}
+      <section className="section" style={{ background: 'linear-gradient(135deg, #FDEDF9 0%, #F5E6F0 100%)' }}>
+        <div className="container" style={{ maxWidth: '900px' }}>
+          <div className="section-header center reveal">
+            <div className="section-label" style={{ color: '#c2185b' }}>नारी शक्ति · Nari Shakti</div>
+            <h2 className="section-title">Why Women <span style={{ color: '#c2185b' }}>Lead bNg</span></h2>
+          </div>
+          <div className="reveal" style={{ background: 'white', borderRadius: 'var(--radius-lg)', padding: '40px', boxShadow: 'var(--shadow)' }}>
+            <p style={{ color: 'var(--gray)', fontSize: '15px', lineHeight: 1.8, marginBottom: '18px' }}>
+              The founding team chose women-first governance because women in India have always been the
+              primary builders of community — from anganwadi workers to ASHA workers to SHG leaders. They
+              were already running the invisible infrastructure of every village. bNg simply made that
+              infrastructure visible and economically valued.
+            </p>
+            <p style={{ color: 'var(--gray)', fontSize: '15px', lineHeight: 1.8, marginBottom: '18px' }}>
+              In practice, this means the <strong>We Five 3-of-5 rule</strong>: in every chapter&apos;s
+              5-member governance council, a minimum of 3 positions are held by women. Not as a quota — as
+              a foundation. A chapter cannot be formed without women in its founding We Five.
+            </p>
+            <p style={{ color: 'var(--gray)', fontSize: '15px', lineHeight: 1.8, marginBottom: '24px' }}>
+              The proof is in promotion: 27 women members have reached Platinum Green Rating tier — the
+              highest contribution level in the system. Many started as homemakers listing pickle recipes
+              for 2 BC and grew into chapter Seva Adhyakshas mentoring dozens of new women members.
+            </p>
+            <div style={{ background: 'linear-gradient(135deg, #FDEDF9, #F5E6F0)', borderRadius: 'var(--radius)', padding: '20px', borderLeft: '4px solid #c2185b' }}>
+              <div style={{ fontFamily: 'Poppins', fontSize: '13px', fontWeight: 800, color: '#c2185b', textTransform: 'uppercase', letterSpacing: '1.5px', marginBottom: '8px' }}>
+                🌸 Nari Shakti Pledge
+              </div>
+              <p style={{ color: 'var(--dark)', fontSize: '15px', lineHeight: 1.7, margin: 0, fontStyle: 'italic' }}>
+                bNg pledges that no chapter will be formed without women in the founding We Five. No Barter
+                Mela will be held without women&apos;s leadership in the organising committee.
+              </p>
             </div>
           </div>
         </div>
